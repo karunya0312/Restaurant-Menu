@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Foodie's Hub</h2>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="menu">
+
+    <!-- Category Template -->
+    <h2>Starters</h2>
+    <div class="items">
+        <!-- 5 items -->
+        <div class="card">
+            <img src="Spring Rolls.jpg">
+            <h3>Spring Rolls</h3>
+            <p>Crispy rolls</p>
+            <span>₹120</span>
+            <button onclick="addToOrder('Spring Rolls',1000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="Manchurian.jpg">
+            <h3>Manchurian</h3>
+            <p>Spicy balls</p>
+            <span>₹150</span>
+            <button onclick="addToOrder('Manchurian',150)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="Paneer Tikka.jpg">
+            <h3>Paneer Tikka</h3>
+            <p>Grilled paneer</p>
+            <span>₹180</span>
+            <button onclick="addToOrder('Paneer Tikka',180)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="Soup.jpg">
+            <h3>Soup</h3>
+            <p>Hot soup</p>
+            <span>₹90</span>
+            <button onclick="addToOrder('Soup',90)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="French Fries.jpg">
+            <h3>French Fries</h3>
+            <p>Crispy fries</p>
+            <span>₹100</span>
+            <button onclick="addToOrder('French Fries',100)">Add</button>
+        </div>
+    </div>
+
+    <!-- Repeat for other categories (Main, Desserts, Beverages) -->
+    <!-- I'll keep short but complete structure -->
+
+    <h2>Main Course</h2>
+    <div class="items">
+        <div class="card"><img src="Biryani.jpg"><h3>Biryani</h3><p>Spicy rice</p><span>₹250</span><button onclick="addToOrder('Biryani',250)">Add</button></div>
+        <div class="card"><img src="Fried Rice.jpg"><h3>Fried Rice</h3><p>Veg rice</p><span>₹180</span><button onclick="addToOrder('Fried Rice',180)">Add</button></div>
+        <div class="card"><img src="Noodles.jpg"><h3>Noodles</h3><p>Chinese style</p><span>₹170</span><button onclick="addToOrder('Noodles',170)">Add</button></div>
+        <div class="card"><img src="Butter Chicken.jpg"><h3>Butter Chicken</h3><p>Rich curry</p><span>₹300</span><button onclick="addToOrder('Butter Chicken',300)">Add</button></div>
+        <div class="card"><img src="Paneer Curry.jpg"><h3>Paneer Curry</h3><p>Veg curry</p><span>₹220</span><button onclick="addToOrder('Paneer Curry',220)">Add</button></div>
+    </div>
+
+    <h2>Desserts</h2>
+    <div class="items">
+        <div class="card"><img src="Ice Cream.jpg"><h3>Ice Cream</h3><p>Cold treat</p><span>₹80</span><button onclick="addToOrder('Ice Cream',80)">Add</button></div>
+        <div class="card"><img src="Gulab Jamun.jpg"><h3>Gulab Jamun</h3><p>Sweet balls</p><span>₹60</span><button onclick="addToOrder('Gulab Jamun',60)">Add</button></div>
+        <div class="card"><img src="Cake.jpg"><h3>Cake</h3><p>Chocolate cake</p><span>₹120</span><button onclick="addToOrder('Cake',120)">Add</button></div>
+        <div class="card"><img src="Brownie.jpg"><h3>Brownie</h3><p>Choco brownie</p><span>₹140</span><button onclick="addToOrder('Brownie',140)">Add</button></div>
+        <div class="card"><img src="Pudding.jpg"><h3>Pudding</h3><p>Soft pudding</p><span>₹90</span><button onclick="addToOrder('Pudding',90)">Add</button></div>
+    </div>
+
+    <h2>Beverages</h2>
+    <div class="items">
+        <div class="card"><img src="Coffee.jpg"><h3>Coffee</h3><p>Hot coffee</p><span>₹70</span><button onclick="addToOrder('Coffee',70)">Add</button></div>
+        <div class="card"><img src="Tea.jpg"><h3>Tea</h3><p>Milk tea</p><span>₹50</span><button onclick="addToOrder('Tea',50)">Add</button></div>
+        <div class="card"><img src="Juice.jpg"><h3>Juice</h3><p>Fresh juice</p><span>₹90</span><button onclick="addToOrder('Juice',90)">Add</button></div>
+        <div class="card"><img src="Smoothie.jpg"><h3>Smoothie</h3><p>Fruit smoothie</p><span>₹110</span><button onclick="addToOrder('Smoothie',110)">Add</button></div>
+        <div class="card"><img src="Milkshake.jpg"><h3>Milkshake</h3><p>Thick shake</p><span>₹120</span><button onclick="addToOrder('Milkshake',120)">Add</button></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
